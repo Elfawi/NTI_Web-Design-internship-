@@ -1,0 +1,22 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+:root{
+    --main:white;
+    --sec:black;
+    --main-heading-size:8rem;
+    --sec-heading-size:2rem;
+}
+.sec1{
+    height: 50rem;
+}
+.card{
+    height: 6rem;
+    box-shadow: 0 5px 5px #777777;
+}
+div img{
+    max-height: 6rem;
+    width: 30%;
+}

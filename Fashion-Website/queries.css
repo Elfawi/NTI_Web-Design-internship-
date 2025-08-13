@@ -1,0 +1,10 @@
+@media (max-width: 75em) {
+  html {
+    font-size: 90%;
+  }
+}
+@media (max-width: 57em) {
+  html {
+    font-size: 80%;
+  }
+}

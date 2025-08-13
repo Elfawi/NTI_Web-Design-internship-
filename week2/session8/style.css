@@ -1,0 +1,55 @@
+*{
+    font-family: "Rubik", sans-serif;
+}
+:root{
+    --primary-color: #f63a61;
+    --dark-color:#111827;
+    --secondry-color:rgba(247, 107, 135, 0.637);
+
+}
+#logo{
+    width: 7rem;
+}
+.main-color, .nav-link{
+    color: var(--dark-color)!important;
+}
+.my-color{
+    color:var(--primary-color)!important;
+}
+.my-bg{
+    background-color: var(--primary-color)!important;
+}
+.my-sec-bg{
+    background-color:var(--secondry-color);
+}
+.top-85{
+    top: 85%!important;
+}
+.start-25{
+    left: 25%!important;
+}
+.icon{background-color: #e6e2e2d3;
+    padding:30%;
+    font-size: 1.5rem;
+}
+.r-sec{
+    margin-left: 5%;
+}
+.side-icon1{
+    background: rgba(255, 217, 120, 1);
+
+    padding:1%;
+    border-radius: 30%;
+}
+.side-icon2{
+    background: rgba(255, 166, 102, 1);
+
+
+    padding:1%;
+    border-radius: 30%;
+}
+.side-icon3{
+    background: rgba(250, 169, 228, 1);
+    padding:1%;
+    border-radius: 30%;
+}

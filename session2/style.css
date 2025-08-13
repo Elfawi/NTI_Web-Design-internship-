@@ -1,0 +1,40 @@
+form{
+    background-color: aqua;
+    width:auto;
+    font-size: 20px;
+    padding: 10px;
+    letter-spacing: 2px;
+    
+}
+input{
+margin: 10px;
+font-size: 18px;
+text-align: center;
+border-radius: 10px;
+
+}
+.mainColor{
+color: blueviolet;
+
+}
+.secondColor{
+
+color: cadetblue;
+}
+.muted-text{
+color: #eee;
+}
+.text-right{
+text-align: right;
+}
+.text-center{
+    text-align: center;
+}
+.text-justify{
+    text-align: justify;
+}
+p{
+text-decoration:dashed  blue 2px underline;
+color: darkmagenta;
+
+}

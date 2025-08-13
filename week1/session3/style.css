@@ -1,0 +1,76 @@
+.special{
+font-size: 2rem;
+font-family:Roboto;
+}
+h1{
+    font-size: 3rem;
+    
+}
+.Ar{
+font-size:2rem;
+font-family:Cairo;
+}
+.icons{
+font-size: 100px;
+color:#00aacc;
+}
+.box{
+    
+padding: 10px;
+    width:auto;
+    height: 100%;
+    background-image: url("background.jpg");
+    text-align:center;
+    background-repeat: no-repeat;
+background-attachment:fixed;
+    background-position:center;
+    background-size: 100%;
+    border:solid 10px black;
+    border-radius: 30px;
+    overflow: hidden;
+
+
+}
+.box2{
+border:5px black solid;
+background-color: blueviolet;
+border-radius:  15px;
+display:inline-block;
+width:31%;
+height: 100%;
+
+}
+.col-4{width: 33.33%;
+margin :0px ; padding:0px
+}
+.col-3{width:25%;
+    margin :0px ; padding:0px
+}
+.card img{
+width: 30%;
+display:inline-block;
+}
+
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .align-center{
+            text-align: center;
+        }
+        .main-heading{
+        
+            margin-top: 5%;
+            margin-bottom: 5%;
+        }
+.top-down-margin{
+margin-top: 5% 0;
+}
+.container{
+    width:95%;
+    margin:auto;
+}
+.row{
+    margin:0px;
+    padding:0px;
+}
